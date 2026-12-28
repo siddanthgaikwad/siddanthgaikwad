@@ -27,7 +27,7 @@ YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Dock
 ### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://instastay-frontend.vercel.app)
 MERN stack, JWT authentication, Stripe payments, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + Render + MongoDB Atlas.
 
-### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform)
+### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform) · [Live Demo](https://jharkhand-tourism-frontend-seven.vercel.app)
 Full-stack MERN platform with AI itinerary planner (Gemini/Groq APIs), role-based dashboards, booking/vendor workflows.
 
 ### 🦺 [Smart Factory PPE Detection](https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System)
