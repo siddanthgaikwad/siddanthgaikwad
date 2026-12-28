@@ -24,20 +24,20 @@ Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin
 ### 🌫️ [Vehicle Detection in Foggy Weather](https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather)
 YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Docker/Kubernetes** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
 
-### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://instastay-siddanth.vercel.app)
+### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://stayinsta.vercel.app)
 MERN stack, JWT authentication, Stripe-ready checkout, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + MongoDB Atlas.
 
-### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform) · [Live Demo](https://jharkhand-tourism-siddanth.vercel.app)
+### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform) · [Live Demo](https://jharkhandgo.vercel.app)
 Full-stack MERN platform with AI itinerary planner (Gemini/Groq APIs), role-based dashboards, booking/vendor workflows.
 
 
-### 🔗 [URL Shortener Service](https://github.com/siddanthgaikwad/url-shortener) · [Live Demo](https://url-shortener-siddanth.vercel.app)
+### 🔗 [URL Shortener Service](https://github.com/siddanthgaikwad/url-shortener) · [Live Demo](https://sniproute.vercel.app)
 Flask + MongoDB Atlas URL shortener with web UI, short-code generation, redirects, click tracking and stats API. Deployed on Vercel.
 
 ### 🦺 [Smart Factory PPE Detection](https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System)
 Real-time YOLOv8 PPE (helmet/vest) detection across image, video, and webcam, Streamlit dashboard, Docker + Kubernetes manifests, Prometheus monitoring.
 
-### 🤖 [Next Word Prediction Using LSTM](https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding) · [Live Demo](https://next-word-prediction-siddanth.vercel.app)
+### 🤖 [Next Word Prediction Using LSTM](https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding) · [Live Demo](https://wordflow-lstm.vercel.app)
 LSTM language model: 100-dim word embeddings, LSTM(150), softmax next-word prediction running live in the browser.
 
 ### 🏠 [RealEstiMate-CI-CD](https://github.com/siddanthgaikwad/RealEstiMate-CI-CD) · [Live Demo](https://realestimate.vercel.app)
