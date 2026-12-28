@@ -3,47 +3,64 @@
 </p>
 
 <p align="center">
-  <b>AI/ML Enthusiast • Full Stack Developer • Aspiring Software Engineer</b>
+  <b>DevOps Engineer • Machine Learning Engineer • Full Stack Developer</b><br/>
+  Docker • Kubernetes • CI/CD • Python • MERN • Java Spring Boot Microservices<br/>
+  <b>Available to join immediately</b> — Hyderabad, India
 </p>
 
 ---
 
-## 💫 Intro
+## 💫 About Me
 
-Computer Science Engineer passionate about **Artificial Intelligence, Machine Learning, and Full Stack Development**.  
-I enjoy building smart solutions, scalable applications, and projects that solve real-world problems.  
-Currently focused on growing as a developer, mastering modern technologies, and creating meaningful impact through code.
+2026 B.Tech Computer Science graduate (Lovely Professional University) who builds and **deploys** end-to-end systems — not just notebooks or tutorials. I have shipped containerized applications on **Kubernetes with Prometheus/Grafana monitoring**, built **Jenkins CI/CD pipelines**, architected a **six-microservice Spring Boot platform**, and deployed **real-time computer vision at 15–20 FPS**.
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🏥 Hospital Bed Monitoring  
-AI-powered real-time occupancy monitoring using computer vision.
+### 📦 [SmartCourier](https://github.com/siddanthgaikwad/SmartCourier) — Event-Driven Courier Platform
+Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin, Notification), Spring Cloud + Eureka, RabbitMQ, MySQL, Zipkin tracing, Docker Compose, React 19 + TypeScript user/admin portals, JWT/RBAC + 2FA OTP.
 
-### 🏨 InstaStay  
-Hotel booking platform with authentication, payments, admin dashboard, and responsive UI.
+### 🌫️ [Vehicle Detection in Foggy Weather](https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather)
+YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Docker/Kubernetes** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
 
-### 🤖 Next Word Prediction  
-Deep learning NLP model for predictive typing and autocomplete.
+### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://insta-stay-topaz.vercel.app)
+MERN stack, JWT authentication, Stripe payments, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + Render + MongoDB Atlas.
+
+### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform)
+Full-stack MERN platform with AI itinerary planner (Gemini/Groq APIs), role-based dashboards, booking/vendor workflows.
+
+### 🦺 [Smart Factory PPE Detection](https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System)
+Real-time YOLOv8 PPE (helmet/vest) detection across image, video, and webcam, Streamlit dashboard, Docker + Kubernetes manifests, Prometheus monitoring.
+
+### 🤖 [Next Word Prediction Using RNN](https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding)
+TensorFlow language model: 100-dim word embeddings, two stacked SimpleRNN layers (256 units), temperature-controlled sampling.
+
+### 🏠 [RealEstiMate-CI-CD](https://github.com/siddanthgaikwad/RealEstiMate-CI-CD)
+House price prediction (Decision Tree Regression) served via FastAPI, containerized with Docker, automated with a **Jenkins CI/CD pipeline** to DockerHub.
 
 ---
 
-## ⚡ Technical Arsenal
+## ⚡ Technical Skills
+
+**DevOps & Cloud:** Kubernetes, Docker, Docker Compose, CI/CD, Jenkins, GitHub Actions, Helm, Linux, Git, Ansible, AWS Fundamentals, Prometheus, Grafana, Alertmanager, Zipkin
+
+**Machine Learning & AI:** Python, Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, TensorFlow, PyTorch, OpenCV, YOLOv8/YOLOv4, FastAPI, Flask
+
+**Full Stack:** React.js, TypeScript, JavaScript, Node.js, Express.js, MongoDB, Java, Spring Boot, Spring Cloud, REST APIs, JWT/RBAC, RabbitMQ, MySQL, PostgreSQL, Tailwind CSS
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow,java,javascript,react,nodejs,express,mongodb,mysql,html,css,docker,git,linux,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,java,spring,js,ts,react,nodejs,express,mongodb,mysql,postgres,docker,kubernetes,jenkins,git,linux,aws&theme=dark" />
 </p>
 
 ---
 
-## 🎯 Current Focus
+## 🎓 Education & Certifications
 
-- Artificial Intelligence & Machine Learning  
-- Full Stack Engineering  
-- DSA & Problem Solving  
-- Backend Systems  
-- Internship Opportunities  
+- **B.Tech, Computer Science and Engineering** — Lovely Professional University (2022–2026)
+- IBM DevOps and Software Engineering — Coursera (Dec 2024)
+- Deep Learning & Introduction to IoT — NPTEL (Nov 2025)
+- Getting Started with AI and Machine Learning — LinkedIn Learning (Mar 2023)
 
 ---
 
@@ -59,13 +76,8 @@ Deep learning NLP model for predictive typing and autocomplete.
   <a href="mailto:siddgaikwad000@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/__siddxx/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
 </p>
 
 ---
 
-<p align="center">
-<i>Build quietly. Let success make the noise.</i>
-</p>
+<p align="center"><i>Build quietly. Let success make the noise.</i></p>
