@@ -24,7 +24,7 @@ Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin
 ### 🌫️ [Vehicle Detection in Foggy Weather](https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather)
 YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Docker/Kubernetes** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
 
-### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://insta-stay-topaz.vercel.app)
+### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://instastay-frontend.vercel.app)
 MERN stack, JWT authentication, Stripe payments, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + Render + MongoDB Atlas.
 
 ### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform)
