@@ -25,10 +25,14 @@ Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin
 YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Docker/Kubernetes** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
 
 ### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://instastay-frontend.vercel.app)
-MERN stack, JWT authentication, Stripe payments, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + Render + MongoDB Atlas.
+MERN stack, JWT authentication, Stripe-ready checkout, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + MongoDB Atlas.
 
 ### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform) · [Live Demo](https://jharkhand-tourism-frontend-seven.vercel.app)
 Full-stack MERN platform with AI itinerary planner (Gemini/Groq APIs), role-based dashboards, booking/vendor workflows.
+
+
+### 🔗 [URL Shortener Service](https://github.com/siddanthgaikwad/url-shortener) · [Live Demo](https://url-shortener-nine-pi-95.vercel.app)
+Flask + MongoDB Atlas URL shortener with web UI, short-code generation, redirects, click tracking and stats API. Deployed on Vercel.
 
 ### 🦺 [Smart Factory PPE Detection](https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System)
 Real-time YOLOv8 PPE (helmet/vest) detection across image, video, and webcam, Streamlit dashboard, Docker + Kubernetes manifests, Prometheus monitoring.
@@ -58,7 +62,7 @@ House price prediction (Decision Tree Regression) served via FastAPI, containeri
 ## 🎓 Education & Certifications
 
 - **B.Tech, Computer Science and Engineering** — Lovely Professional University (2022–2026)
-- IBM DevOps and Software Engineering — Coursera (Dec 2024)
+- IBM DevOps and Software Engineering — Coursera (Nov 2024)
 - Deep Learning & Introduction to IoT — NPTEL (Nov 2025)
 - Getting Started with AI and Machine Learning — LinkedIn Learning (Mar 2023)
 
