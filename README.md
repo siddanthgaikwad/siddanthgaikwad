@@ -40,8 +40,8 @@ Real-time YOLOv8 PPE (helmet/vest) detection across image, video, and webcam, St
 ### 🤖 [Next Word Prediction Using RNN](https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding)
 TensorFlow language model: 100-dim word embeddings, two stacked SimpleRNN layers (256 units), temperature-controlled sampling.
 
-### 🏠 [RealEstiMate-CI-CD](https://github.com/siddanthgaikwad/RealEstiMate-CI-CD)
-House price prediction (Decision Tree Regression) served via FastAPI, containerized with Docker, automated with a **Jenkins CI/CD pipeline** to DockerHub.
+### 🏠 [RealEstiMate-CI-CD](https://github.com/siddanthgaikwad/RealEstiMate-CI-CD) · [Live Demo](https://real-esti-mate-ci-cd.vercel.app)
+House-price estimate (Decision Tree Regression) served via FastAPI with a web form and input validation. Deployed live on Vercel.
 
 ---
 
