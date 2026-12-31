@@ -5,37 +5,40 @@
 <p align="center">
   <b>DevOps Engineer • Machine Learning Engineer • Full Stack Developer</b><br/>
   Docker • Kubernetes • CI/CD • Python • MERN • Java Spring Boot Microservices<br/>
-  <b>Available to join immediately</b> — Hyderabad, India
+  <b>Available to join immediately</b> — Hyderabad, India<br/>
+  🌐 <a href="https://siddanthgaikwad.github.io/Personal_portfolio_website/">Portfolio</a>
 </p>
 
 ---
 
 ## 💫 About Me
 
-2026 B.Tech Computer Science graduate (Lovely Professional University) who builds and **deploys** end-to-end systems — not just notebooks or tutorials. I have shipped containerized applications on **Kubernetes with Prometheus/Grafana monitoring**, built **Jenkins CI/CD pipelines**, architected a **six-microservice Spring Boot platform**, and deployed **real-time computer vision at 15–20 FPS**.
+2026 B.Tech Computer Science graduate (Lovely Professional University) who builds and **deploys** end-to-end systems — not just notebooks or tutorials. I have shipped containerized applications on **Kubernetes with Prometheus/Grafana monitoring**, built **Jenkins CI/CD pipelines**, architected a **Spring Boot microservices platform**, and deployed full-stack and ML demos live. Skills below are balanced equally across DevOps, Machine Learning/AI, and Full Stack.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 📦 [SmartCourier](https://github.com/siddanthgaikwad/SmartCourier) — Event-Driven Courier Platform
-Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin, Notification), Spring Cloud + Eureka, RabbitMQ, MySQL, Zipkin tracing, Docker Compose, React 19 + TypeScript user/admin portals, JWT/RBAC + 2FA OTP.
+Java 21, Spring Boot microservices (API Gateway, Auth, Delivery, Tracking, Admin, Notification), Spring Cloud + Eureka, RabbitMQ, MySQL, Zipkin tracing, Docker Compose, React + TypeScript portals, JWT/RBAC. Runs locally with Docker Compose.
 
 ### 🌫️ [Vehicle Detection in Foggy Weather](https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather)
-YOLOv8 + Dark Channel Prior dehazing, FastAPI inference APIs, deployed on **Docker/Kubernetes** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
+Dark Channel Prior dehazing + pretrained COCO YOLOv8m (not fog-trained) behind a FastAPI API, deployed locally on **Docker/Kubernetes (Minikube)** with **Prometheus/Grafana** monitoring (`/metrics` + ServiceMonitor).
 
 ### 🏨 [InstaStay](https://github.com/siddanthgaikwad/instastay) — Hotel Booking Platform · [Live Demo](https://stayinsta.vercel.app)
-MERN stack, JWT authentication, Stripe-ready checkout, Cloudinary uploads, user/admin dashboards. Deployed on Vercel + MongoDB Atlas.
+MERN stack, JWT authentication, Cloudinary uploads, user/admin dashboards. Checkout is a labelled demo booking (Stripe not configured, no card charged). Deployed on Vercel + MongoDB Atlas.
 
 ### 🧭 [Jharkhand Tourism Platform](https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform) · [Live Demo](https://jharkhandgo.vercel.app)
-Full-stack MERN platform with AI itinerary planner (Gemini/Groq APIs), role-based dashboards, booking/vendor workflows.
-
+Full-stack MERN platform with AI itinerary planner code (Gemini/Groq — keys not configured in the live demo yet), role-based dashboards, booking/vendor workflows.
 
 ### 🔗 [URL Shortener Service](https://github.com/siddanthgaikwad/url-shortener) · [Live Demo](https://sniproute.vercel.app)
 Flask + MongoDB Atlas URL shortener with web UI, short-code generation, redirects, click tracking and stats API. Deployed on Vercel.
 
 ### 🦺 [Smart Factory PPE Detection](https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System)
-Real-time YOLOv8 PPE (helmet/vest) detection across image, video, and webcam, Streamlit dashboard, Docker + Kubernetes manifests, Prometheus monitoring.
+YOLOv8 helmet/person detection + HSV vest heuristic across image, video, and webcam, Streamlit dashboard, Docker + Kubernetes manifests, Prometheus monitoring. Demo aid, not a certified safety system; training dataset not in repo.
+
+### 🏥 [Hospital Bed Monitoring](https://github.com/siddanthgaikwad/Real-Time-Hospital-Bed-Monitoring-)
+Offline YOLOv8m bed-occupancy estimate with fixed bed zones and **simulated** RFID wristband verification (no real hardware, not a clinical system).
 
 ### 🤖 [Next Word Prediction Using LSTM](https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding) · [Live Demo](https://wordflow-lstm.vercel.app)
 LSTM language model: 100-dim word embeddings, LSTM(150), softmax next-word prediction running live in the browser.
@@ -43,13 +46,16 @@ LSTM language model: 100-dim word embeddings, LSTM(150), softmax next-word predi
 ### 🏠 [RealEstiMate-CI-CD](https://github.com/siddanthgaikwad/RealEstiMate-CI-CD) · [Live Demo](https://realestimate.vercel.app)
 House-price estimate (Decision Tree Regression) served via FastAPI with a web form and input validation. Deployed live on Vercel.
 
+### 🌐 [Personal Portfolio](https://github.com/siddanthgaikwad/Personal_portfolio_website) · [Live](https://siddanthgaikwad.github.io/Personal_portfolio_website/)
+Static portfolio with 9 projects, certifications, and live-demo links, hosted on GitHub Pages.
+
 ---
 
 ## ⚡ Technical Skills
 
 **DevOps & Cloud:** Kubernetes, Docker, Docker Compose, CI/CD, Jenkins, GitHub Actions, Helm, Linux, Git, Ansible, AWS Fundamentals, Prometheus, Grafana, Alertmanager, Zipkin
 
-**Machine Learning & AI:** Python, Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, TensorFlow, PyTorch, OpenCV, YOLOv8/YOLOv4, FastAPI, Flask
+**Machine Learning & AI:** Python, Machine Learning, Deep Learning, Artificial Intelligence, Computer Vision, NLP, LLMs, TensorFlow, PyTorch, OpenCV, YOLOv8, FastAPI, Flask
 
 **Full Stack:** React.js, TypeScript, JavaScript, Node.js, Express.js, MongoDB, Java, Spring Boot, Spring Cloud, REST APIs, JWT/RBAC, RabbitMQ, MySQL, PostgreSQL, Tailwind CSS
 
